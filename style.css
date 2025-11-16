@@ -1,0 +1,300 @@
+@media screen and (min-width:400px) and (max-width: 768px){
+    body{
+        width: 100%;
+        background: rgb(243,234,227);
+        font-size: 1rem;
+        margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 0;
+    }
+     .container{
+        width: 400px;
+        background: #fff;
+        margin:  4rem auto ;
+        padding-bottom: 1.2rem;
+       border-bottom-left-radius: 7px;
+       border-bottom-right-radius: 7px;
+     }
+     .img-min{
+        width: 100%;
+        height: 270px;
+       border-top-left-radius: 15px;
+        border-top-right-radius: 15px;
+     }
+     .img-big{
+        width: 0%;
+        opacity: 0;
+     }
+     .subtitle{
+        margin-left: 1rem;
+        letter-spacing: 6px;
+        color: grey;
+        font-size: 1rem;
+        margin-top: -0.1rem;
+     }
+     .title{
+        margin-left: 1rem;
+         
+        margin-top: 0.6rem;
+        max-width: 16ch;
+        line-height: 35px;
+        font-size: 2.4rem;
+     }
+     .text{
+        margin-left: 1rem;
+        margin-top: 1.2rem;
+        color: grey;
+        max-width: 35ch;
+        font-size: 1.1rem;
+        line-height: 20px;
+     }
+     .price{
+        margin-top: 2rem;
+        height: 2.2rem;
+        margin-left: 1rem;
+        display: flex;
+        align-items: center;
+     }
+     .now-price{
+        color:rgb(61,129,104);
+        padding-right: 1rem;
+        font-size: 2.2rem;
+        font-weight: bold;
+     }
+     button{
+        width: 330px;
+        margin-left:1rem;
+        height: 3.4rem;
+        background: rgb(61,129,104);
+        text-align: center;
+        border-radius: 7px;
+        border: none;
+             }
+     i{
+        padding-right: 0.5rem;
+     }
+     .icon{
+        color: white;
+     }
+     .text2{
+        color: grey;
+        margin-left: 1rem;
+        margin-top: -1rem;
+     }
+     .old-price{
+        text-decoration: line-through;
+        color: grey;
+     }
+     body, p, button {
+    font-family:'Libertinus Serif Display';
+}
+ .section2{
+   padding-left: 1rem;
+}
+}
+
+
+
+@media screen and (min-width: 769px){
+    body{
+        margin: 0;
+        background: rgb(243,234,227);
+        font-size: 1rem;
+        width: 100%;
+          min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 0;
+    }
+    .container{
+        margin: auto;
+        width: 600px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        background: #fff;
+        grid-template-columns: reverse;
+        border-radius: 10px;
+        height: 400px;
+        padding-bottom: 2rem;
+    }
+    .img-min{
+        width: 0%;
+        opacity: 0;
+    }
+    .img-big{
+        width: 100%;
+        border-bottom-left-radius: 10px;
+        border-top-left-radius: 10px;
+        height: 432px;
+        margin-top: -1rem;
+      }
+    .subtitle{
+         margin-top: 1.5rem;
+         margin-left: 1.5rem;
+         color: grey;
+         letter-spacing: 7px;
+    }
+    .title{
+        margin-left: 1.5rem;
+      font-size: 2rem;;
+        margin-top: 1rem;
+        max-width: 13ch;
+         line-height: 30px;
+    }
+    .text{
+        color: grey;
+        margin: 1.5rem 1.5rem 0;
+        line-height: 20px;
+        max-width: 27ch;
+        font-size: 1rem;
+    }
+    .text2{
+    
+       
+        color: grey;
+        font-size: 1rem;
+    }
+      .price{
+        margin-top: 1.5rem;
+        height: 2.6rem;
+        margin-left: 1.5rem;
+        display: flex;
+        align-items: center;
+     }
+     .now-price{
+        color:rgb(61,129,104);
+        padding-right: 1rem;
+        font-size: 2rem;
+        font-weight: bold;
+     }
+     button{
+        width: 78%;
+        margin-left: 2.2rem;
+        height: 3rem;
+        background: rgb(61,129,104);
+        text-align: center;
+        border-radius: 12px;
+        border: none;
+         margin-top: 1rem;
+          
+      
+             }
+     i{
+        padding-right: 0.5rem;
+     }
+     .icon{
+        color: white;
+     }
+      .old-price{
+        text-decoration: line-through;
+        color: grey;
+     }
+     body, p, button {
+    font-family:'Libertinus Serif Display';
+}
+.section1{
+   height: 100%;
+   width: 100%;
+}
+}
+ @media screen and (max-width: 400px){
+body{
+        width: 100%;
+        background: rgb(243,234,227);
+        font-size: 1rem;
+        margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 0;
+    }
+     .container{
+        width: 300px;
+        background: #fff;
+        margin:  0rem auto ;
+        padding-bottom: 1.2rem;
+       border-radius: 15px;
+       
+     }
+     .img-min{
+        width: 100%;
+        height: 200px;
+       border-top-left-radius: 15px;
+        border-top-right-radius: 15px;
+     }
+     .img-big{
+        width: 0%;
+        opacity: 0;
+     }
+     .subtitle{
+        margin-left: 1rem;
+        letter-spacing: 6px;
+        color: grey;
+        font-size: 0.85rem;
+        margin-top: -0.1rem;
+     }
+     .title{
+        margin-left: 1rem;
+         
+        margin-top: 0.6rem;
+        max-width: 16ch;
+        line-height: 27px;
+        font-size: 1.9rem;
+     }
+     .text{
+        margin-left: 1rem;
+        margin-top: 1.2rem;
+        color: grey;
+        max-width: 35ch;
+        font-size: 0.9rem;
+        line-height: 16px;
+     }
+     .price{
+        margin-top: 2rem;
+        height: 2.2rem;
+        margin-left: 1rem;
+        display: flex;
+        align-items: center;
+     }
+     .now-price{
+        color:rgb(61,129,104);
+        padding-right: 1rem;
+        font-size: 1.9rem;
+        font-weight: bold;
+     }
+     button{
+        width: 265px;
+        margin-left:1rem;
+        height: 3.4rem;
+        background: rgb(61,129,104);
+        text-align: center;
+        border-radius: 7px;
+        border: none;
+             }
+     i{
+        padding-right: 0.5rem;
+     }
+     .icon{
+        color: white;
+     }
+     .text2{
+        color: grey;
+        margin-left: 1rem;
+        margin-top: -1rem;
+     }
+     .old-price{
+        text-decoration: line-through;
+        color: grey;
+        font-size: 0.85rem;
+     }
+     body, p, button {
+    font-family:'Libertinus Serif Display';
+}
+ 
+}
+ 
